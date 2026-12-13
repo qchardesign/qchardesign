@@ -38,7 +38,7 @@
     <rect width="196" height="94" rx="14" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1" />
     <rect x="0" y="0" width="196" height="3" rx="1.5" fill="#38bdf8" fill-opacity="0.7" />
     <text x="16" y="26" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1">STACK FOOTPRINT</text>
-    <text x="16" y="57" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="900">12 Languages</text>
+    <text x="16" y="57" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="900">13 Languages</text>
     <text x="16" y="79" fill="#a1a1aa" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600">Cross-Repo Production Code</text>
   </g>
   <g transform="translate(648, 56)">
@@ -53,38 +53,38 @@
 
   <g transform="translate(36, 188)" clip-path="url(#qdLangBarClip)">
     <rect width="808" height="12" fill="#18181b" />
-    <rect x="0" y="0" width="258" height="12" fill="#89e051" /><rect x="258" y="0" width="182" height="12" fill="#3178c6" /><rect x="440" y="0" width="122" height="12" fill="#e34c26" /><rect x="562" y="0" width="116" height="12" fill="#f1e05a" /><rect x="678" y="0" width="102" height="12" fill="#3572A5" /><rect x="780" y="0" width="28" height="12" fill="#b07219" />
+    <rect x="0" y="0" width="243" height="12" fill="#89e051" /><rect x="243" y="0" width="191" height="12" fill="#3178c6" /><rect x="434" y="0" width="121" height="12" fill="#e34c26" /><rect x="555" y="0" width="110" height="12" fill="#f1e05a" /><rect x="665" y="0" width="94" height="12" fill="#3572A5" /><rect x="759" y="0" width="49" height="12" fill="#4F5D95" />
   </g>
   
   <g transform="translate(36, 216)">
     <circle cx="5" cy="6" r="4.5" fill="#89e051" />
     <text x="18" y="10" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700">Shell</text>
-    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">30.6%</text>
+    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">28.0%</text>
   </g>
   <g transform="translate(312, 216)">
     <circle cx="5" cy="6" r="4.5" fill="#3178c6" />
     <text x="18" y="10" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700">TypeScript</text>
-    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">21.5%</text>
+    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">22.1%</text>
   </g>
   <g transform="translate(588, 216)">
     <circle cx="5" cy="6" r="4.5" fill="#e34c26" />
     <text x="18" y="10" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700">HTML</text>
-    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">14.5%</text>
+    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">14.0%</text>
   </g>
   <g transform="translate(36, 240)">
     <circle cx="5" cy="6" r="4.5" fill="#f1e05a" />
     <text x="18" y="10" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700">JavaScript</text>
-    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">13.7%</text>
+    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">12.6%</text>
   </g>
   <g transform="translate(312, 240)">
     <circle cx="5" cy="6" r="4.5" fill="#3572A5" />
     <text x="18" y="10" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700">Python</text>
-    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">12.1%</text>
+    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">10.9%</text>
   </g>
   <g transform="translate(588, 240)">
-    <circle cx="5" cy="6" r="4.5" fill="#b07219" />
-    <text x="18" y="10" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700">Java</text>
-    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">3.4%</text>
+    <circle cx="5" cy="6" r="4.5" fill="#4F5D95" />
+    <text x="18" y="10" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700">PHP</text>
+    <text x="242" y="10" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">5.6%</text>
   </g>
 
   <text x="36" y="272" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
